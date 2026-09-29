@@ -1,0 +1,32 @@
+{
+  "n_rows": 200000,
+  "delay_rate": 0.012345,
+  "test_size": 0.2,
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.88605,
+      "precision_weighted": 0.9888576207442596,
+      "recall_weighted": 0.88605,
+      "f1_weighted": 0.9293871552218338,
+      "roc_auc": 0.9455088664848941
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.994875,
+      "precision_weighted": 0.9946208789644616,
+      "recall_weighted": 0.994875,
+      "f1_weighted": 0.9947025145474275,
+      "roc_auc": 0.9968455055563743
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.90355,
+      "precision_weighted": 0.988513850120806,
+      "recall_weighted": 0.90355,
+      "f1_weighted": 0.939417988375395,
+      "roc_auc": 0.9670168996007575
+    }
+  ],
+  "selected_model": "Random Forest"
+}

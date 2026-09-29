@@ -1,0 +1,24 @@
+DeliverWise — Industrial Internship Report (draft v1)
+=====================================================
+
+File:
+  v1_HarshaPriya_Industrial_Internship_Report.docx
+
+What you still insert
+- Internship certificate (reserved page after the cover)
+- Offer letter (reserved page + Appendix 11.1)
+- Declaration date and place (left blank)
+- Optional official EduSkills organisation chart (placeholder in 1.5)
+
+Page numbers
+- Start from Chapter 1
+- Bottom centre
+- If Word shows "PAGE" instead of a number, select the footer and press F9,
+  or open Print Preview once.
+
+TOC
+- Update page numbers in Table C.1 after you insert the scans.
+
+Rebuild later
+  .venv\Scripts\python internship_report\generate_figures.py
+  .venv\Scripts\python internship_report\build_report.py

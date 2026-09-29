@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeliverWise — Restaurant Analytics Platform</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css?v=20260929" />
+</head>
+<body data-page="home">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="/">DeliverWise</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+          <li class="nav-item nav-app-links"><a class="nav-link" href="/analytics.html">Analytics</a></li>
+          <li class="nav-item nav-app-links"><a class="nav-link" href="/predict.html" id="nav-predict">Prediction</a></li>
+          <li class="nav-item nav-app-links"><a class="nav-link" href="/recommend.html">Recommendations</a></li>
+          <li class="nav-item nav-app-links"><a class="nav-link" href="/report.html">Report</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-brand btn-sm" href="#upload">Upload Dataset</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="hero-grid">
+      <div>
+        <div class="hero-kicker">
+          <i data-lucide="sparkles"></i>
+          Restaurant intelligence platform
+        </div>
+        <h1 class="hero-title">DeliverWise</h1>
+        <p class="hero-subtitle">AI-Powered Restaurant Analytics Platform</p>
+        <p class="hero-copy">
+          DeliverWise helps restaurants transform operational data into actionable business insights.
+          It analyzes restaurant performance, predicts delivery delays using AI, and generates
+          intelligent recommendations that improve operational efficiency across dine-in, takeaway,
+          Swiggy, and Zomato operations.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-brand btn-xl" href="#upload">Upload Dataset</a>
+          <a class="btn btn-ghost btn-xl" href="#how-it-works">Learn More</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="flow-illustration" viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#4A6FA5"/>
+              <stop offset="100%" stop-color="#B8956C"/>
+            </linearGradient>
+          </defs>
+          <line class="flow-line" x1="140" y1="52" x2="140" y2="88"/>
+          <line class="flow-line" x1="140" y1="120" x2="140" y2="156"/>
+          <line class="flow-line" x1="140" y1="188" x2="140" y2="224"/>
+          <line class="flow-line" x1="140" y1="256" x2="140" y2="292"/>
+
+          <rect class="flow-node" x="55" y="20" width="170" height="40" rx="12"/>
+          <text x="140" y="45" text-anchor="middle">Restaurant Ops</text>
+
+          <rect class="flow-node" x="55" y="88" width="170" height="40" rx="12"/>
+          <text x="140" y="113" text-anchor="middle">Dataset (CSV)</text>
+
+          <rect class="flow-node flow-node-accent" x="55" y="156" width="170" height="40" rx="12"/>
+          <text x="140" y="181" text-anchor="middle">AI Engine</text>
+
+          <rect class="flow-node" x="55" y="224" width="170" height="40" rx="12"/>
+          <text x="140" y="249" text-anchor="middle">Analytics</text>
+
+          <rect x="45" y="292" width="190" height="44" rx="14" fill="url(#g1)" stroke="none"/>
+          <text x="140" y="319" text-anchor="middle" fill="#fff">Business Decisions</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="landing-section">
+      <h2>What DeliverWise Does</h2>
+      <p class="lead-line">Three capabilities designed for restaurant operators and analysts.</p>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="icon-badge"><i data-lucide="bar-chart-3"></i></div>
+          <h3>Analyze</h3>
+          <p>Visualize operational trends, revenue, branch performance, and delivery efficiency.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon-badge"><i data-lucide="brain"></i></div>
+          <h3>Predict</h3>
+          <p>Predict delivery delays using machine learning models.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon-badge"><i data-lucide="lightbulb"></i></div>
+          <h3>Recommend</h3>
+          <p>Generate intelligent business recommendations backed by analytics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-section" id="how-it-works">
+      <h2>How It Works</h2>
+      <p class="lead-line">A clear path from raw restaurant data to operational decisions.</p>
+      <div class="workflow-list">
+        <div class="workflow-item">
+          <div class="step-badge">1</div>
+          <div>
+            <h3>Upload Dataset</h3>
+            <p>Import your restaurant operations CSV securely into DeliverWise.</p>
+          </div>
+        </div>
+        <div class="workflow-item">
+          <div class="step-badge">2</div>
+          <div>
+            <h3>Validate &amp; Process Data</h3>
+            <p>Confirm structure, columns, and readiness for analysis.</p>
+          </div>
+        </div>
+        <div class="workflow-item">
+          <div class="step-badge">3</div>
+          <div>
+            <h3>Generate Analytics</h3>
+            <p>Explore revenue, delays, peak hours, weather impact, and branch comparison.</p>
+          </div>
+        </div>
+        <div class="workflow-item">
+          <div class="step-badge">4</div>
+          <div>
+            <h3>Predict Delays</h3>
+            <p>Estimate delay risk from live operational conditions.</p>
+          </div>
+        </div>
+        <div class="workflow-item">
+          <div class="step-badge">5</div>
+          <div>
+            <h3>Business Recommendations</h3>
+            <p>Receive prioritized actions supported by statistics from your data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section">
+      <h2>Business Benefits</h2>
+      <p class="lead-line">Outcomes that matter to restaurant leadership teams.</p>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="eye"></i></div>
+          <h3>Operational Visibility</h3>
+          <p>See what is happening across channels and branches in one place.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="cpu"></i></div>
+          <h3>AI-driven Decisions</h3>
+          <p>Use predictions to plan staffing and dispatch before delays escalate.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="trending-up"></i></div>
+          <h3>Revenue Optimization</h3>
+          <p>Identify high-performing cuisines, periods, and customer segments.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="timer-off"></i></div>
+          <h3>Delay Reduction</h3>
+          <p>Spot traffic, weather, and peak-hour patterns that slow fulfillment.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="git-branch"></i></div>
+          <h3>Branch Performance Analysis</h3>
+          <p>Compare outlets and focus coaching where delay risk is highest.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-badge"><i data-lucide="heart-handshake"></i></div>
+          <h3>Customer Satisfaction</h3>
+          <p>Improve on-time experience across dine-in, takeaway, and delivery apps.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-section" id="upload">
+      <h2>Upload Your Dataset</h2>
+      <p class="lead-line">Upload restaurant data to unlock Analytics, Prediction, Recommendations, and Report.</p>
+      <div class="upload-card">
+        <div class="upload-zone" id="upload-zone" role="button" tabindex="0" aria-label="Upload dataset">
+          <div class="icon-badge"><i data-lucide="upload-cloud"></i></div>
+          <h3>Drag &amp; drop your file here</h3>
+          <p>or click to browse · Supported formats: <strong>CSV • XLSX • JSON</strong></p>
+          <input type="file" id="dataset-file" accept=".csv,.xlsx,.json,text/csv,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden />
+        </div>
+
+        <div class="upload-progress" id="upload-progress">
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="progress-label" id="progress-label">Uploading…</div>
+        </div>
+
+        <div class="upload-success" id="upload-success">
+          <h3><i data-lucide="circle-check"></i> Dataset Successfully Loaded</h3>
+          <div class="meta-grid">
+            <div class="meta-card">
+              <div class="label">Dataset Name</div>
+              <div class="value" id="meta-name">—</div>
+            </div>
+            <div class="meta-card">
+              <div class="label">Rows</div>
+              <div class="value" id="meta-rows">—</div>
+            </div>
+            <div class="meta-card">
+              <div class="label">Columns</div>
+              <div class="value" id="meta-columns">—</div>
+            </div>
+            <div class="meta-card">
+              <div class="label">Missing Cells</div>
+              <div class="value" id="meta-missing">—</div>
+            </div>
+            <div class="meta-card">
+              <div class="label">File Size</div>
+              <div class="value" id="meta-size">—</div>
+            </div>
+            <div class="meta-card">
+              <div class="label">Status</div>
+              <div class="value" id="meta-status">—</div>
+            </div>
+          </div>
+
+          <div class="readiness-panel" id="readiness-panel">
+            <h4>Dataset Overview / Readiness</h4>
+            <div class="capability-list" id="capability-list"></div>
+            <div class="mapping-block">
+              <h5>Detected column mappings</h5>
+              <ul id="mapping-list" class="mapping-list"></ul>
+            </div>
+            <div class="mapping-block">
+              <h5>Derived features</h5>
+              <ul id="derived-list" class="mapping-list"></ul>
+            </div>
+            <p class="prediction-ready-note" id="prediction-ready-note"></p>
+          </div>
+
+          <div class="upload-actions mt-4">
+            <a class="btn btn-brand btn-xl" id="btn-start-analysis" href="/analytics.html">Start Analysis</a>
+            <a class="btn btn-outline-brand btn-xl" href="/report.html">Open Report</a>
+          </div>
+        </div>
+        <p class="text-danger mt-3 mb-0" id="upload-error"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
