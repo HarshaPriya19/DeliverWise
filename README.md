@@ -10,6 +10,8 @@ DeliverWise is an internal analytics dashboard for restaurant managers. It helps
 
 This is **not** a food-ordering app.
 
+Application code is in `backend/` and `frontend/`. `notebooks/analysis.ipynb` trains the model. `models/` is gitignored, so prediction is unavailable until that notebook has been run locally. `internship_report/` and `ppt/` are internship write-ups and are not required to run the app.
+
 ## Dataset
 
 Kaggle datasets enhanced with synthetic business and restaurant features.
